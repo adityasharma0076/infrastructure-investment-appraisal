@@ -1,6 +1,6 @@
 # Infrastructure Investment Appraisal | Toronto-area BRT
 
-Independent illustrative investment feasibility case by Aditya Sharma (November 2026), with an AI-assisted Python reproduction and portfolio dashboard. Not commissioned by or affiliated with Arup, TTC, Metrolinx or any public agency.
+Independent infrastructure investment feasibility case by Aditya Sharma (November 2026), featuring Excel financial modelling, Python-based scenario analysis and an investment performance dashboard.
 
 ![Investment dashboard](BRT_Investment_Dashboard.png)
 
